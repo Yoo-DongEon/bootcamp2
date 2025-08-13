@@ -14,18 +14,18 @@ body {
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
 }
 
-/* --- 바로 이 부분입니다! --- */
+
 .display {
     background-color: #A9A9A9;
     border-radius: 10px;
-    color: black; /* 글자색을 검은색으로 변경 */
+    color: black; 
     text-align: right;
     font-size: 80px;
     padding: 20px;
     margin-bottom: 20px;
     box-sizing: border-box;
 }
-/* -------------------------- */
+
 
 .buttons {
     display: grid;
